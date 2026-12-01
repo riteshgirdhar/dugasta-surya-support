@@ -1,16 +1,10 @@
 {
-  "updated_at": "2026-12-01T15:42:15+05:30",
+  "updated_at": "2026-12-01T16:11:31+05:30",
   "timezone": "Asia/Kolkata",
   "window": "Mon–Sat 09:00–18:00 IST",
   "status": "free",
   "status_label": "Free now",
   "slots": [
-    {
-      "start": "2026-12-01T16:30:00+05:30",
-      "end": "2026-12-01T17:00:00+05:30",
-      "label": "Tue 1 Dec, 4:30 PM IST",
-      "free": true
-    },
     {
       "start": "2026-12-01T17:00:00+05:30",
       "end": "2026-12-01T17:30:00+05:30",
@@ -753,6 +747,12 @@
       "start": "2026-12-09T15:30:00+05:30",
       "end": "2026-12-09T16:00:00+05:30",
       "label": "Wed 9 Dec, 3:30 PM IST",
+      "free": true
+    },
+    {
+      "start": "2026-12-09T16:00:00+05:30",
+      "end": "2026-12-09T16:30:00+05:30",
+      "label": "Wed 9 Dec, 4:00 PM IST",
       "free": true
     }
   ]
