@@ -1,16 +1,10 @@
 {
-  "updated_at": "2026-12-03T14:09:10+05:30",
+  "updated_at": "2026-12-03T14:29:36+05:30",
   "timezone": "Asia/Kolkata",
   "window": "Mon–Sat 09:00–18:00 IST",
   "status": "busy",
   "status_label": "In a meeting until 2:30 PM IST",
   "slots": [
-    {
-      "start": "2026-12-03T14:30:00+05:30",
-      "end": "2026-12-03T15:00:00+05:30",
-      "label": "Thu 3 Dec, 2:30 PM IST",
-      "free": true
-    },
     {
       "start": "2026-12-03T15:00:00+05:30",
       "end": "2026-12-03T15:30:00+05:30",
