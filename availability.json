@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:45:19+05:30",
+  "updated_at": "2026-12-04T11:00:33+05:30",
   "timezone": "Asia/Kolkata",
   "window": "Mon–Sat 09:00–18:00 IST",
   "status": "free",
@@ -753,6 +753,12 @@
       "start": "2026-12-12T10:30:00+05:30",
       "end": "2026-12-12T11:00:00+05:30",
       "label": "Sat 12 Dec, 10:30 AM IST",
+      "free": true
+    },
+    {
+      "start": "2026-12-12T11:00:00+05:30",
+      "end": "2026-12-12T11:30:00+05:30",
+      "label": "Sat 12 Dec, 11:00 AM IST",
       "free": true
     }
   ]
